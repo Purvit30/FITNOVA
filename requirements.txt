@@ -1,0 +1,9 @@
+fastapi==0.95.2
+uvicorn[standard]==0.21.1
+SQLAlchemy==2.0.22
+databases==0.6.4
+passlib[bcrypt]==1.7.4
+python-jose==3.3.0
+python-multipart==0.0.6
+pydantic==1.10.12
+requests==2.31.0
